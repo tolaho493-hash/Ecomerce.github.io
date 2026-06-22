@@ -1,0 +1,324 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+/* == Navbar == */
+.navbar {
+     background-color: #1e293b;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 100px;
+    border-bottom: 1px solid rgb(92, 92, 92);
+    position: sticky;
+    top: 0;
+
+}
+.navbar .search {
+    display: flex;
+    align-items: center;
+}
+
+.navbar .search input {
+    border-radius: 4px;
+    padding: 6px 10px;
+    border: none;
+    outline: none;
+    width: 210px;
+    height: 35px;
+}
+
+/* == logo == */
+.navbar .logo h3 {
+    font-size: 28px;
+    color: wheat;
+}
+
+/* == menu == */
+.navbar .menu {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    list-style: none;
+    gap: 20px;
+}
+
+.navbar .menu li a {
+    text-decoration: none;
+    color: white;
+    transition: all 0.3s ease;
+}
+
+.navbar .menu li a:hover {
+    color: #38bdf8;
+}
+
+/* == Search == */
+.navbar .search input {
+    border-radius: 4px;
+    padding: 4px 7px;
+    border: none;
+    outline: none;
+    width: 210px;
+}
+
+/* ==================== Hero ==================== */
+.hero {
+    width: 100%;
+    min-height: 85vh;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 50px 100px;
+    background: linear-gradient(to right, #0f172a, #1e3a8a);
+    color: white;
+}
+
+.hero-text {
+    width: 50%;
+}
+
+.hero-text h1 {
+    font-size: 60px;
+    margin-bottom: 20px;
+}
+
+.hero-text p {
+    line-height: 30px;
+    margin-bottom: 25px;
+    color: #dbeafe;
+}
+
+.hero-text button {
+    padding: 14px 30px;
+    border: none;
+    background: #38bdf8;
+    color: white;
+    border-radius: 8px;
+    cursor: pointer;
+    font-size: 16px;
+}
+
+.hero-image {
+    width: 40%;
+}
+
+.hero-image img {
+    width: 100%;
+}
+
+/* ==================== Popular Products ==================== */
+.popular-product {
+    padding: 50px 100px;
+
+}
+
+.popular-product h2 {
+    font-size: 28px;
+    margin-bottom: 20px;
+}
+
+.popular-product .product-box {
+    width: 100%;
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr 1fr;
+    gap: 20px;
+}
+
+.popular-product .product-box .box {
+    border-radius: 8px;
+    overflow: hidden;
+    box-shadow: rgba(0, 0, 0, 0.15) 0px 2px 8px;
+    height: 100%;
+}
+
+.popular-product .product-box .box .box-image img {
+    width: 100%;
+    height: 200px;
+    object-fit: contain;
+    padding: 20px;
+    /* border-radius: 8px; */
+}
+
+/* box-title */
+.popular-product .product-box .box-title {
+    padding: 20px;
+}
+
+.popular-product .product-box .box-title h5 {
+    font-size: 16px;
+    margin-bottom: 5px;
+    font-weight: normal;
+    overflow: hidden;
+    text-transform: capitalize;
+
+    display: -webkit-box;
+    /* បើកមុខងារគ្រប់គ្រងប្លុកអត្ថបទ។​ */
+    -webkit-line-clamp: 1;
+    /* កំណត់ឱ្យបង្ហាញតែ 1 បន្ទាត់ */
+    -webkit-box-orient: vertical;
+    /* រៀបអក្សរតាមទិសបញ្ឈរ។ */
+    overflow: hidden;
+    /* លាក់អក្សរដែលលើស។ */
+    text-overflow: ellipsis;
+    /* បង្ហាញសញ្ញា ... បើអក្សរលើស */
+    white-space: nowrap;
+    បង្ខំមិនឱ្យចុះបន្ទាត់ថ្មី
+}
+
+.popular-product .product-box .box-title .title {
+    font-size: 14px;
+}
+
+.popular-product .product-box .box-title .btn-price {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-top: 10px;
+}
+
+.popular-product .product-box .box-title .ptice {
+    color: red;
+    font-weight: bold;
+}
+
+.popular-product .product-box .box-title .btn {
+    height: 100%;
+    display: flex;
+    align-items: flex-end;
+}
+
+.popular-product .product-box .box-title .btn .btn-same {}
+
+.btn-same {
+    padding: 10px 20px;
+    border: none;
+    border-radius: 6px;
+    background-color: blue;
+    color: white;
+    transition: all 0.3s;
+    width: 100%;
+    cursor: pointer;
+}
+
+.btn-same:hover {
+    background-color: rgb(2, 2, 224);
+}
+
+  /* <!-- SMG Error --> */
+.smg-error p{
+    color:red
+    
+}
+/* ==================== Form ==================== */
+.add-product {
+    padding: 15px 100px;
+}
+
+.add-product h2 {
+    font-size: 28px;
+    margin-bottom: 20px;
+}
+
+.form-input {
+    display: flex;
+    gap: 30px;
+    align-items: flex-start;
+    justify-content: center;
+}
+
+#product_form {
+    /* margin: 50px auto; */
+    padding: 25px;
+    background: #fff;
+    border-radius: 12px;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+    width: 40%;
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+#product_form input,
+#product_form textarea {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    outline: none;
+    font-size: 15px;
+    transition: 0.3s;
+}
+
+#product_form input:focus,
+#product_form textarea:focus {
+    border-color: #2563eb;
+    box-shadow: 0 0 5px rgba(37, 99, 235, 0.3);
+}
+
+#product_form textarea {
+    resize: none;
+    height: 120px;
+}
+
+
+
+#product_form button:hover {
+    background: #1d4ed8;
+}
+
+
+/* ==================== Form ==================== */
+table {
+    width: 60%;
+    border-collapse: collapse;
+    background: white;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, .1);
+    border-radius: 10px;
+    overflow: hidden;
+}
+
+thead {
+    background: #2563eb;
+    color: white;
+}
+
+th,
+td {
+    padding: 10px;
+    text-align: center;
+    border-bottom: 1px solid #ddd;
+}
+
+tbody tr:hover {
+    background: #f5f5f5;
+}
+
+td button {
+    border: none;
+    padding: 8px 15px;
+    border-radius: 5px;
+    cursor: pointer;
+    color: white;
+    margin: 0 3px;
+}
+
+td button:first-child {
+    background: orange;
+}
+
+td button:last-child {
+    background: red;
+}
+
+td button:hover {
+    opacity: .8;
+}
+
+.error-form{
+    text-align: center;
+    color: red;
+}

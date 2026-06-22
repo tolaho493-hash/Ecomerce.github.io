@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ecommerce_website</title>
+    <link rel="stylesheet" href="index.css">
+</head>
+
+<body>
+
+    <div class="main-login">
+        <h3>Welcome</h3>
+        <p>Login to your account</p>
+
+        <div class="group-form">
+            <label>Email:</label> <br>
+            <input id="email" type="email" placeholder="Enter your email">
+        </div>
+
+        <div class="group-form">
+            <label>Password:</label> <br>
+            <input id="password" type="password" placeholder="Enter your password">
+        </div>
+
+        <div class="group-form">
+            <button id="btn_login" type="button">Login</button>
+        </div>
+
+        <div class="error_smg" id="errorMsg">
+            <p class="error">Invalid email or password</p>
+        </div>
+
+    </div>
+
+    <script>
+        const btnLogin = document.getElementById('btn_login');
+        const errorMsg = document.getElementById('errorMsg');
+
+        // hide error at start
+        errorMsg.style.display = "none";
+
+        btnLogin.addEventListener('click', () => {
+
+            const email = document.getElementById('email').value.trim();
+            const password = document.getElementById('password').value.trim();
+
+            if (email === 'user@.com' && password === '0000') {
+                window.location.href = "home.html";
+            } else {
+                errorMsg.style.display = "block";
+            }
+
+        });
+    </script>
+
+</body>
+
+</html>

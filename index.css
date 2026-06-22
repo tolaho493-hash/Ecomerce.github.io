@@ -1,0 +1,75 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Arial', sans-serif;
+}
+
+body {
+    background-color: #f0f0f0;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    /* background: url("https://media.giphy.com/media/oEI9uBYSzLpBK/giphy.gif"); */
+}
+
+/* =======main login styles ======= */
+
+.main-login {
+    width: 360px;
+    background-color: #f0f0f0;
+    box-shadow: rgba(3, 102, 214, 0.3) 0px 0px 0px 3px;
+    padding: 25px;
+    border-radius: 12px;
+
+
+}
+
+.main-login h3 {
+    text-align: center;
+    font-size: 38px;
+    font-weight: bold;
+
+}
+
+.main-login p {
+    text-align: center;
+    margin-top: 3px;
+    font-size: 14px;
+    color: #333;
+}
+
+.group-form{
+    margin-top: 20px;
+
+}
+.group-form input,button {
+    padding: 10px 15px;
+    width: 100%;
+    border:1px solid #ccc;
+    border-radius: 8px;
+    margin-top: 10px;
+    color: #333;
+}
+
+.group-form input:focus {
+    outline: none;
+    border-color: #007BFF;
+}
+
+.group-form button {
+    background-color: #4488d0;
+    color: #fff;
+    border: none;
+    cursor: pointer;
+}
+.group-form button:hover {
+    background-color: #0059b8;
+    transition: background-color 0.3s ease;
+}
+.error_smg p{
+    color: red;
+    font-size: 12px;
+    margin-top: 5px;
+}

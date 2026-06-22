@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Website</title>
+    <link rel="stylesheet" href="home.css">
+</head>
+
+<body>
+    <nav class="navbar">
+        <div class="logo">
+            <h3>ST SHOP</h3>
+        </div>
+
+        <ul class="menu" id="menu">
+            <li>
+                <a href="">Home</a>
+            </li>
+            <li>
+                <a href="">Product</a>
+            </li>
+            <li>
+                <a href="">About</a>
+            </li>
+            <li>
+                <a href="">Contact</a>
+            </li>
+        </ul>
+        <div class="search">
+             <input id="search_product" type="text" placeholder="Search Product...">
+        </div>
+
+
+        <!-- <div class="menu-icon" >
+            <i class="fa-solid fa-bars"></i>
+        </div> -->
+
+
+    </nav>
+
+    <!-- ============== Hero ============== -->
+    <section class="hero">
+        <div class="hero-text">
+            <h1>Best Product For Your Life</h1>
+            <button>Shop Now</button>
+        </div>
+        <div class="hero-image">
+            <img src="https://cdn-icons-png.flaticon.com/512/3081/3081559.png">
+        </div>
+    </section>
+    <!-- ============== Popular Products ============== -->
+    <section class="popular-product">
+        <h2>Popular Products</h2>
+        <!-- SMG Error -->
+        <div class="smg-error" id="smg_error">
+            <!-- <p>Cannot Get Data</p> -->
+        </div>
+        <div class="loading" id="loading">
+            <!-- <p>Loading....</p> -->
+        </div>
+
+        <div id="product_box" class="product-box">
+            <div class="box">
+                <div class="box-image">
+                    <img src="https://i.pinimg.com/736x/af/89/88/af8988f60161559ee2b919376dd42077.jpg" alt="">
+                </div>
+                <div class="box-title">
+                    <h5>Card Title 1</h5>
+                    <div class="btn-price">
+                        <p class="ptice">$109.90</p>
+                        <div class="btn">
+                            <button class="btn-same">View Detail</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="box">
+                <div class="box-image">
+                    <img src="https://i.pinimg.com/736x/af/89/88/af8988f60161559ee2b919376dd42077.jpg" alt="">
+                </div>
+                <div class="box-title">
+                    <h5>Card Title 1</h5>
+                    <div class="btn-price">
+                        <p class="ptice">$109.90</p>
+                        <div class="btn">
+                            <button class="btn-same">View Detail</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="box">
+                <div class="box-image">
+                    <img src="https://i.pinimg.com/736x/af/89/88/af8988f60161559ee2b919376dd42077.jpg" alt="">
+                </div>
+                <div class="box-title">
+                    <h5>Card Title 1</h5>
+                    <div class="btn-price">
+                        <p class="ptice">$109.90</p>
+                        <div class="btn">
+                            <button class="btn-same">View Detail</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="box">
+                <div class="box-image">
+                    <img src="https://i.pinimg.com/736x/af/89/88/af8988f60161559ee2b919376dd42077.jpg" alt="">
+                </div>
+                <div class="box-title">
+                    <h5>Card Title 1</h5>
+                    <div class="btn-price">
+                        <p class="ptice">$109.90</p>
+                        <div class="btn">
+                            <button class="btn-same">View Detail</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+ <!-- ============== Form ============== -->
+    <section class="add-product">
+        <h2>Add New Product</h2>
+        <section class="form-input">
+            <form id="product_form">
+                <input id="id" type="number" placeholder="Product ID">
+                <input id="name" type="text" placeholder="Product Name">
+                <input id="price" type="number" placeholder="Price">
+                <textarea id="smg" placeholder="Description"></textarea>
+                <button type="submit" class="btn-same">Add Product</button>
+
+                <div id="error_form" class="error-form">
+                    <!-- <p>Please input form</p> -->
+                </div>
+            </form>
+
+            <table border="1">
+                <thead>
+                    <tr>
+                        <th>Product ID</th>
+                        <th>Product Name</th>
+                        <th>Price</th>
+                        <th>Message</th>
+                        <th>Action</th>
+                    </tr>
+                </thead>
+                <tbody id="product_table">
+                    <!-- <tr>
+                        <td>1</td>
+                        <td>iPhone 15</td>
+                        <td>Good Product</td>
+                        <td>$999</td>
+                        <td>
+                            <button>Edit</button>
+                            <button>Delete</button>
+                        </td>
+                    </tr> -->
+                </tbody>
+            </table>
+        </section>
+    </section>
+    <script src="home.js"></script>
+</body>
+
+</html>
